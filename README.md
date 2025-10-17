@@ -1,2 +1,3 @@
-# mentoring-kamil
-Mentoring Kamil
+# Mentoring Kamil
+
+Welcome to the Mentoring Kamil repository!
